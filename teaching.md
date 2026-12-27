@@ -46,7 +46,7 @@ I am teaching a Generative AI in Business and Social Science (MIS/BAX 372T, Unde
   <p>We also study the economics around the models: token costs and budgeting for LLM-based products, and how the global AI supply chain is structured. Each class opens with "AI in the Wild," a short student briefing on recent developments in AI.</p>
   <p><em>Topics:</em> LLM and Transformer foundations; prompt engineering and in-context learning; evaluation and audit; retrieval-augmented generation; fine-tuning and preference alignment; AI agents; limitations and risks; token economics and the AI supply chain.</p>
   <p><em>Prerequisite:</em> MIS 304, BAX 304, or an equivalent programming course.</p>
-  <p>Check out the [Course Syllabus] (https://docs.google.com/document/d/1jsQWVI8FIAswRFqmIL5i5CvHDQpI6lRtXFUkJceYgxU/edit?usp=sharing){: .btn}  </p>
+  <p>Check out the [Course Syllabus](https://docs.google.com/document/d/1jsQWVI8FIAswRFqmIL5i5CvHDQpI6lRtXFUkJceYgxU/edit?usp=sharing){: .btn}  </p>
 </div>
 
 I have taught or supported a range of courses while at NYU, that span data science and machine learning, undergraduate core education, and platforms. I enjoy both enabling students to understand AI, business and economic concepts, and helping them, hands-on, to become better programmers and data scientists. 
